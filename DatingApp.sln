@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingApp.API", "DatingApp.API\DatingApp.API.csproj", "{A8418046-6D4F-493F-8300-6B516359A4B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingApp.Domain", "DatingApp.Domain\DatingApp.Domain.csproj", "{C3165D1F-F357-4027-AE13-72A2556BF92F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingApp.Infrastructure", "DatingApp.Infrastructure\DatingApp.Infrastructure.csproj", "{0190DA79-919F-4253-90B2-A1DA22EE9D63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatingApp.Core", "DatingApp.Core\DatingApp.Core.csproj", "{7EBA5362-7FE0-4E30-93F4-CB411466C0A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8418046-6D4F-493F-8300-6B516359A4B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8418046-6D4F-493F-8300-6B516359A4B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8418046-6D4F-493F-8300-6B516359A4B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8418046-6D4F-493F-8300-6B516359A4B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3165D1F-F357-4027-AE13-72A2556BF92F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3165D1F-F357-4027-AE13-72A2556BF92F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3165D1F-F357-4027-AE13-72A2556BF92F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3165D1F-F357-4027-AE13-72A2556BF92F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0190DA79-919F-4253-90B2-A1DA22EE9D63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0190DA79-919F-4253-90B2-A1DA22EE9D63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0190DA79-919F-4253-90B2-A1DA22EE9D63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0190DA79-919F-4253-90B2-A1DA22EE9D63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7EBA5362-7FE0-4E30-93F4-CB411466C0A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EBA5362-7FE0-4E30-93F4-CB411466C0A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EBA5362-7FE0-4E30-93F4-CB411466C0A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EBA5362-7FE0-4E30-93F4-CB411466C0A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
