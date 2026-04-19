@@ -482,3 +482,8 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+DatingApp.API/appsettings.json
+DatingApp.API/dating.db
+DatingApp.API/dating.db-shm
+DatingApp.API/dating.db-wal
